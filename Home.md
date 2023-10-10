@@ -1,13 +1,13 @@
 Bienvenidos a la Wiki de la aplicación Vinilos
 
-# Inception
+## Inception
 
-## [Backlog de producto](Backlog de producto)
+### [Backlog de Producto](Backlog_de_producto)
 
-# Sprint 1
-
-
-# Sprint 2
+## Sprint 1
 
 
-# Sprint 3
+## Sprint 2
+
+
+## Sprint 3
