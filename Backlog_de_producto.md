@@ -9,7 +9,7 @@ Link: https://github.com/orgs/MISW-4203-2023/projects/1/views/1
 | HU02 | Consultar la información detallada de un álbum  | --- |  Tareas |
 | HU03 | Consultar el listado de artistas  | --- | Tareas |
 | HU04 | Consultar la información detallada de un artista  | --- | Tareas |
-| HU05 | Consultar  listado de coleccionista  | --- | Tareas |
+| HU05 | Consultar  listado de coleccionista  | --- | * Diseño del mockup UI (Figma) <br> * Definir la estructura que va a tener el proyecto <br> * Realizar la interfaz grafica <br> * Creación de la comunicación de la interfaz con el servicio <br> * Creación del servicio <br> * Mapeo de los datos <br> * Manejo de errores del back <br> * Pruebas e2e manuales <br> * Pruebas automatizadas <br> * Documentación |
 | HU06 | Consultar la información detallada de coleccionista  | --- | Tareas |
-| HU07 | Crear un album  | --- | Tareas |
+| HU07 | Crear un album  | --- | * Diseño del mockup UI (Figma) <br> * Realizar la interfaz grafica en kotlin <br> * Definir la estructura que va a tener el proyecto <br> * Creación de la comunicación de la interfaz con el servicio <br> * Creación del servicio para enviar la información <br> * Verificar que el backend cuente con validaciones para no duplicar la información <br> * Mostrar los errores manejados en el back <br> * Pruebas e2e manuales <br> * Pruebas automatizadas <br> * Documentación <br>  |
 | HU08 | Agregar Artistas a favoritos  | --- | Tareas |
