@@ -5,8 +5,8 @@ Link: https://github.com/orgs/MISW-4203-2023/projects/1/views/1
 
 | Id | Nombre | Puntos | Tareas |
 | ---- | ------------------------------ | --- | ------ |
-| HU01 | Consultar catálogo de álbumes  | 8 | Tareas |
-| HU02 | Consultar la información detallada de un álbum  | 5 |  Tareas |
+| HU01 | Consultar catálogo de álbumes  | 8 | Diseño de interfaz UI <br> Servicio de datos API <br> Desarrollo interfaz (Material Design) <br> Lógica de la interfaz(Kotlin) <br> Pruebas  <br> Documentación |
+| HU02 | Consultar la información detallada de un álbum  | 5 |  Diseño de interfaz UI <br> Servicio de datos API <br> Desarrollo interfaz (Material Design) <br> Lógica de la interfaz(Kotlin) <br> Pruebas <br> Documentación |
 | HU03 | Consultar el listado de artistas  | 8 | Diseño UI Figma <br>  Creación Interfaz Gráfica <br> Creación del modelo de datos <br> Definición de ViewModels <br> Creación del serviceAPI <br> Configuración DataBinding <br> Pruebas Manuales <br> Documentación|
 | HU04 | Consultar la información detallada de un artista  | 8 | Diseño de la interfaz de usuario UI (Figma)<br>Implementación con Material Design<br>Definir modelo de artista<br>Obtención de los datos desde el API Rest<br>Programación en kotlin (lógica de la interfaz de usuario)<br>    Información del artista<br>    Información de los álbumes relacionados<br>Navegación<br>    Agregar navegación hacia la pantalla información detallada<br>Pruebas<br>    Pruebas E2E manuales<br>    Pruebas automatizadas<br>Documentación |
 | HU05 | Consultar  listado de coleccionista  | 8 | * Diseño del mockup UI (Figma) <br> * Realizar la interfaz grafica <br> * Creación de la comunicación de la interfaz con el servicio <br> * Creación del servicio <br> * Mapeo de los datos <br> * Manejo de errores del back <br> * Pruebas e2e manuales <br> * Pruebas automatizadas <br> * Documentación |
