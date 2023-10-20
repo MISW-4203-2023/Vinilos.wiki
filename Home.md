@@ -7,11 +7,17 @@ Bienvenidos a la Wiki de la aplicación Vinilos
 ### [Diseño del Producto](https://www.figma.com/file/shlIoDkTHEvxRYZWwbfSqp/Wireframe?type=design&node-id=2%3A82918&mode=design&t=wvc3K4VGnqdt0idX-1)
 ### [Reuniones](Reuniones)
 
+***
+
 
 ## Sprint 1
+
+***
 
 
 ## Sprint 2
 
+
+***
 
 ## Sprint 3
