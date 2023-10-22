@@ -15,9 +15,9 @@ Bienvenidos a la Wiki de la aplicación Vinilos
 ***
 
 
-## [Sprint 2](Sprint 2)
+## [Sprint 2](Sprint_2)
 
 
 ***
 
-## [Sprint 3](Sprint 3)
+## [Sprint 3](Sprint_3)
