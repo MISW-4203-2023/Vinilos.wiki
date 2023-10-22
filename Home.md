@@ -10,7 +10,7 @@ Bienvenidos a la Wiki de la aplicación Vinilos
 ***
 
 
-## [Sprint 1](Sprint 1)
+## [Sprint 1](Sprint_1)
 
 ***
 
