@@ -9,3 +9,9 @@ Bienvenidos a la Wiki de la aplicación Vinilos
 ### [Sprint 3](Sprint_3)
 
 ### [Reuniones](Reuniones)
+
+### [Diseño Arquitectónico](Diseno_Arquitectonico)
+
+### [Plan de pruebas](Plan_de_pruebas)
+
+### [Definición del gitflow](Definicion_gitflow)
