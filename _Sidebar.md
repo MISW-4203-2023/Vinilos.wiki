@@ -7,4 +7,4 @@
 ### [Diseño Arquitectónico](Diseno_Arquitectonico)
 ### [Plan de pruebas](Plan_de_pruebas)
 ### [Definición del gitflow](Definicion_gitflow)
-### [Retrospectivas](Restrospectivas)
+### [Retrospectivas](Retropectivas)
