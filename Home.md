@@ -16,4 +16,4 @@ Bienvenidos a la Wiki de la aplicación Vinilos
 
 ### [Definición del gitflow](Definicion_gitflow)
 
-### [Restrospectivas](Restrospectivas)
+### [Retrospectivas](Restrospectivas)
