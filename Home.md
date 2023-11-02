@@ -1,19 +1,19 @@
 Bienvenidos a la Wiki de la aplicación Vinilos
 
-### [Inception](Inception)
+# [Inception](Inception)
 
-### [Sprint 1](Sprint_1)
+# [Sprint 1](Sprint_1)
 
-### [Sprint 2](Sprint_2)
+# [Sprint 2](Sprint_2)
 
-### [Sprint 3](Sprint_3)
+# [Sprint 3](Sprint_3)
 
-### [Reuniones](Reuniones)
+# [Reuniones](Reuniones)
 
-### [Diseño Arquitectónico](Diseno_Arquitectonico)
+# [Diseño Arquitectónico](Diseno_Arquitectonico)
 
-### [Plan de pruebas](Plan_de_pruebas)
+# [Plan de pruebas](Plan_de_pruebas)
 
-### [Definición del gitflow](Definicion_gitflow)
+# [Definición del gitflow](Definicion_gitflow)
 
 ### [Retrospectivas](Retrospectivas)
