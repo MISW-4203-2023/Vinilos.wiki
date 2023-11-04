@@ -5,6 +5,6 @@
 
 #### [HU03 - Consultar el listado de artistas](https://github.com/MISW-4203-2023/Vinilos/issues/73)
 
-###Pruebas E2E
+### Pruebas E2E
 
 Video funcionamiento
