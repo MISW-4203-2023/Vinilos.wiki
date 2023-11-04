@@ -7,4 +7,6 @@
 
 ### Pruebas E2E
 
-Video funcionamiento
+[Video funcionamiento](https://uniandes.sharepoint.com/:v:/s/EquipoXXAplicacionesMviles/EdwOEv3v6KNBjNiM00N4ozMBjs43ztMCk4rECv5aywHOSw?e=a2zXCu&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+
+Falta Video pruebas E2E Manuales
