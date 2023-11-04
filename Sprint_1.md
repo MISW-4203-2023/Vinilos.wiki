@@ -10,3 +10,5 @@
 [Video funcionamiento](https://uniandes.sharepoint.com/:v:/s/EquipoXXAplicacionesMviles/EdwOEv3v6KNBjNiM00N4ozMBjs43ztMCk4rECv5aywHOSw?e=a2zXCu&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
 
 [Video pruebas e2e manuales](https://uniandes.sharepoint.com/:v:/s/EquipoXXAplicacionesMviles/Ea5th2ruOOdFkYqn6D7PmgsBUd9LmcFNgqciRu_zmIb22Q?e=QezJ9d&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+
+## Resultados de la estrategia de pruebas
