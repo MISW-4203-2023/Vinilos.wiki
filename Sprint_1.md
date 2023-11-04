@@ -11,4 +11,7 @@
 
 [Video pruebas e2e manuales](https://uniandes.sharepoint.com/:v:/s/EquipoXXAplicacionesMviles/Ea5th2ruOOdFkYqn6D7PmgsBUd9LmcFNgqciRu_zmIb22Q?e=QezJ9d&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
 
-## Resultados de la estrategia de pruebas
+### Resultados de la estrategia de pruebas
+
+[ResultadosPruebas.pdf](https://github.com/MISW-4203-2023/Vinilos/files/13257952/ResultadosPruebas.pdf)
+
