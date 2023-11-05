@@ -11,6 +11,4 @@ Bienvenidos a la Wiki de la aplicación Vinilos
 
 ### [Plan de pruebas](Plan_de_pruebas)
 
-### [Definición del gitflow](Definicion_gitflow)
-
 ### [Retrospectivas](Retrospectivas)
