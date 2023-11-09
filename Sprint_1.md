@@ -17,4 +17,5 @@
 
 
 ### Retrospectiva
+[Sprint 1](https://github.com/MISW-4203-2023/Vinilos/files/13303441/Retrospectiva.Sprint.1.pdf)
 
