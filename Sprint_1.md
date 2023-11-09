@@ -15,3 +15,6 @@
 
 [ResultadosPruebas.pdf](https://github.com/MISW-4203-2023/Vinilos/files/13257952/ResultadosPruebas.pdf)
 
+
+### Retrospectiva
+
