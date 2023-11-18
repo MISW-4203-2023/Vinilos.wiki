@@ -13,7 +13,7 @@
 
 ### Resultados de la estrategia de pruebas
 
-
+[ResultadosPruebasSprint2.pdf](https://github.com/MISW-4203-2023/Vinilos/files/13400833/ResultadosPruebasSprint2.pdf)
 
 ### Performance
 
