@@ -13,4 +13,5 @@
 ## Sprint 2
 
 [Diagrama de Clases Parte 1](https://uniandes.sharepoint.com/:i:/s/EquipoXXAplicacionesMviles/EVcWDPqJIoRGm_pfJiOBuTgBMKQoviMg7_h_vsLlN2IKLg?e=AlxIRS)
+
 [Diagrama de Clases Parte 2](https://uniandes.sharepoint.com/:i:/s/EquipoXXAplicacionesMviles/EZBYo5iE3NRLn2Y2bSJH9rEBSaNfYp_5laQYln35UNCemA?e=0NyV5E)
