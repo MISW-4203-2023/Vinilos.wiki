@@ -21,5 +21,3 @@
 
 [Microptimizaciones](Microptimizaciones)
 
-
-### Perfilamiento
