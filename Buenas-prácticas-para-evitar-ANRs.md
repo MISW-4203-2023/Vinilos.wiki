@@ -1,1 +1,1 @@
-#Buenas prácticas para evitar ANRs
+# Buenas prácticas para evitar ANRs
