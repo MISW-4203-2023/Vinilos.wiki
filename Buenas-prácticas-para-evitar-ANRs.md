@@ -1,0 +1,1 @@
+#Buenas prácticas para evitar ANRs
