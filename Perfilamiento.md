@@ -2,7 +2,7 @@
 
 [Video Pruebas Profiler y Monkey test](https://uniandes.sharepoint.com/:v:/s/EquipoXXAplicacionesMviles/ERc85GcGhy1HjdM6kVKVTRwBkA_XaqGOi_OQhiWMp3Zvug?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=2P1H3e)
 
-## Pruebas Profiler
+## Anilis de ejecución de Profiler y Monkey test
 
 1. Se habilita el profiler para nuestra aplicación: En esta pantalla nos permitirá observar el uso de memoria, CPU y Energia al ejecutar la aplicación:
 
