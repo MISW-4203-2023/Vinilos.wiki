@@ -21,3 +21,9 @@
 
 [Microptimizaciones](Microptimizaciones)
 
+## Buenas prácticas para evitar ANRs
+[Buenas-prácticas-para-evitar-ANRs](Buenas-prácticas-para-evitar-ANRs)
+
+
+## Buenas prácticas para el consumo de Memoria
+[Buenas-prácticas-para-consumo-Memoria](Buenas-prácticas-para-consumo-Memoria)
