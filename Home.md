@@ -12,3 +12,5 @@ Bienvenidos a la Wiki de la aplicación Vinilos
 ### [Plan de pruebas](Plan_de_pruebas)
 
 ### [Retrospectivas](Retrospectivas)
+
+### [Burndown chart](Burndown_chart)
