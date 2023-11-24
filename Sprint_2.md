@@ -31,3 +31,9 @@
 
 ### Buenas prácticas para el consumo de Memoria
 [Buenas-prácticas-para-consumo-Memoria](Buenas-prácticas-para-consumo-Memoria)
+
+
+### Retrospectiva Sprint 2
+
+* [Presentación]
+* [Video](https://uniandes.sharepoint.com/:v:/s/EquipoXXAplicacionesMviles/ER_8XBqWYgVNs0cnUG8xE4MBtsVkjBePMOZPi7OVZN5ENQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=l4w75M)
