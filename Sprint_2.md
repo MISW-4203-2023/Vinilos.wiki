@@ -41,4 +41,4 @@
 
 
 ### Burndown chart
-[Burndown chart](Burndown_chart)
+[Burndown chart](Burndown_chart_2)
