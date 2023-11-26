@@ -27,7 +27,7 @@
 
 **1.6. Diagrama de Contexto:**
 
-* [Diagrama de contexto](https://uniandes-my.sharepoint.com/:i:/g/personal/ma_ninog12_uniandes_edu_co/EcCey-F7k_1Fu_wNkM5p-U4BeDU7K36O6hrQlu7QbCAsFQ?e=ud3HU4) 
+![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/36693d28-0c82-48d2-af46-84944c7a3f52)
 
  
 **1.7. Modelo de GUI:**
@@ -36,6 +36,93 @@
 
 * [Diseño del producto](https://www.figma.com/file/shlIoDkTHEvxRYZWwbfSqp/Wireframe?type=design&node-id=2-82918&mode=design&t=A65FTxFq5EvWnBJl-0) 
 
+![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/1e8c65be-e7b3-4f76-8142-6e4cd3f9490e)
+
+ 
+ ## **2. Contexto de la estrategia de pruebas**
+
+**2.1. Objetivos:**
+
+* Evaluar el cumplimiento de los atributos de calidad de las [funcionalidades core](bookmark://_Funcionalidades_Core) sobre la interfaz de usuario mediante la implementación de pruebas manuales, pruebas automatizadas e2e y pruebas unitarias. 
+
+* Validar el correcto funcionamiento de la aplicación para listar artistas y listar álbumes. 
+
+* Identificar y documentar errores sobre las [funcionalidades core](bookmark://_Funcionalidades_Core) del sistema. 
+
+* Documentar las funcionalidades core de la aplicación. 
+
+* Establecer métricas específicas para evaluar el rendimiento, identificar posibles cuellos de botella y optimizar el sistema para ofrecer una experiencia de usuario óptima.
+
+
+**2.2. Duración de la iteración de pruebas:**
+
+La duración del sprint será de dos semanas a partir del lunes 6 de noviembre al viernes 17 de noviembre, dedicando una intensidad de 32 horas por sprint.
+
+|#|Actividad|Responsable|Objetivos|Fecha Inicio|Fecha Entrega|Horas Personas|
+|--|--|--|--|--|--|--|
+|1|Realizar pruebas manuales sobre la interfaz.|Tester 1 |1,2|06/11/23|17/11/23|1|
+|2|Desarrollar las pruebas unitarias para el repository y el view Model |Tester 2, Tester 3, Tester 4|1,2|06/11/23|17/11/23|2,5,5|
+|3|Desarrollar las pruebas automatizadas E2E sobre la navegación de las pantallas.|-Tester 2|1,2|06/11/23|17/11/23|4|
+|4|Desarrollar las pruebas automatizadas E2E sobre la interfaz de las pantallas.|Tester 1 |1,2|06/11/23|17/11/23|4|
+|5|Desarrollar plan de pruebas automatizadas con Monkey test |Tester 1, Tester 2|1,2|06/11/23|17/11/23|2,2|
+|6|Documentar las incidencias encontradas en la aplicación |Tester 1, Tester 3|3|06/11/23|17/11/23|1,3|
+|7|Documentar las incidencias encontradas en la aplicación |Tester 4|4|06/11/23|17/11/23|3|
+
+**2.3. Presupuesto de pruebas: **
+
+**2.3.1. Recursos Humanos** 
+Se espera contar con 4 ingenieros o profesional a fin al desarrollo de software con una experiencia entre 1 y 2 año en la ejecución de pruebas automatizadas. 
+
+* 4 ingenieros automatizadores (32 Horas/persona) 
+
+El valor de un ingeniero tester automatizador es de $15.110 hora* 
+
+* https://co.talent.com/salary?job=tester 
  
 
- ## **2. Contexto de la estrategia de pruebas**
+**2.3.2. Recursos Computacionales** 
+
+* **Recursos de Software:** 
+
+1. Android Studio Giraffe | 2022.3.1 Patch 2 
+2. Android SDK 9.0 y 12.0 
+3. Windows 10 y  11  
+4. Java 
+5. Docker  
+
+* **Recursos de Hardware:**
+
+ **Computadores **
+
+1. Equipo 1: Computador portatil con Win 11 Pro. 32gb de Ram, Core i9. 
+2. Equipo 2: MacBook Pro, Chip M2 Max, 64 GB RAM, macOs Sonoma V14.0 
+3. Equipo 3: Computador portatil con Win 10, 16 Ram, core i5 
+4. Equipo 4: Portátil con Win 11, 16gb de Ram, Core i7 
+
+**Dispositivos Móviles**
+
+* Emulador: Pixel_3a_API_33_x86_64 
+* Emulador: Pixel_5_API_33 
+* Dispositivo Fisico: Android versión 13, versión de One UI 5.1 
+ 
+**2.4. TNT (Técnicas, Niveles y Tipos) de pruebas:**
+ 
+|Nivel|Tipo|Técnica|Objetivo|
+|--|--|--|--|
+|Sistema|Funcionales|Manuales|1,2|
+|Sistema|Funcionales|Pruebas Unitarias|1,2|
+|Sistema|Funcionales|Automatizadas E2E (Expresso y Monkey test) |1,2|
+
+**2.5. Distribución de Esfuerzo** 
+
+Teniendo en cuenta que los objetivos van a dirigidos a verificar el funcionamiento la aplicación, hemos decidido usar el patrón pirámide de automatización, específicamente en esta iteración nos centraremos en las pruebas automatizadas e2e por medio de expreso, además de las pruebas unitarias, por último, dedicaremos un poco menos de esfuerzo en las pruebas manuales.  
+
+Es importante recordar que este patrón sugiere que se debería dedicar más esfuerzo a las pruebas automatizadas y a los niveles de mayor granularidad, dado que a medida que uno sube de nivel de granularidad las pruebas son más costosas y demoradas. 
+
+|#|Actividad|Responsable|Objetivos|Fecha Inicio|Fecha Entrega|Horas|
+|--|--|--|--|--|--|--|
+|Pruebas manuales|Realizar pruebas manuales sobre la interfaz.|Tester 1 |1,2|06/11/23|17/11/23|1|
+|Pruebas unitarias|Desarrollar las pruebas unitarias para el repository y el view Model |Tester 2, Tester 3, Tester 4|1,2|06/11/23|17/11/23|12|
+|Pruebas automatizadas E2E|Desarrollar las pruebas automatizadas E2E sobre la navegación de las pantallas.|-Tester 2|1,2|06/11/23|17/11/23|6|
+||Desarrollar las pruebas automatizadas E2E sobre la interfaz de las pantallas.|Tester 1 |1,2|06/11/23|17/11/23|6|
+||Desarrollar plan de pruebas automatizadas con Monkey test |Tester 1, Tester 2|1,2|06/11/23|17/11/23|4|
