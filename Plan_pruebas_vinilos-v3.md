@@ -22,15 +22,9 @@
  
 **1.5. Diagrama de Arquitectura:**
 
-* [Diagrama de Paquetes](https://uniandes-my.sharepoint.com/:i:/g/personal/ma_ninog12_uniandes_edu_co/ERJAT3yZgXpHun8WmB74x1gBsk9rMHQiY8Ek-f-isTADyg?e=E21ogl) 
+[Diagramas](Diagramas) 
 
-* [Diagrama de Componentes](https://uniandes-my.sharepoint.com/:i:/g/personal/ma_ninog12_uniandes_edu_co/EfeQNKYdaqZAk1MwOshRWFkBerseJSxpZDTfRHp8j9NLfw?e=yDoYSo) 
 
-* [Diagrama de Clases Parte 1](https://uniandes.sharepoint.com/:i:/s/EquipoXXAplicacionesMviles/EVcWDPqJIoRGm_pfJiOBuTgBMKQoviMg7_h_vsLlN2IKLg?e=AlxIRS) 
-
-* [Diagrama de Clases Parte 2](https://uniandes.sharepoint.com/:i:/s/EquipoXXAplicacionesMviles/EZBYo5iE3NRLn2Y2bSJH9rEBSaNfYp_5laQYln35UNCemA?e=0NyV5E) 
-
- 
 **1.6. Diagrama de Contexto:**
 
 * [Diagrama de contexto](https://uniandes-my.sharepoint.com/:i:/g/personal/ma_ninog12_uniandes_edu_co/EcCey-F7k_1Fu_wNkM5p-U4BeDU7K36O6hrQlu7QbCAsFQ?e=ud3HU4) 
