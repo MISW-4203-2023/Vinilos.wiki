@@ -126,3 +126,8 @@ Es importante recordar que este patrón sugiere que se debería dedicar más esf
 |Pruebas automatizadas E2E|Desarrollar las pruebas automatizadas E2E sobre la navegación de las pantallas.|-Tester 2|1,2|06/11/23|17/11/23|6|
 ||Desarrollar las pruebas automatizadas E2E sobre la interfaz de las pantallas.|Tester 1 |1,2|06/11/23|17/11/23|6|
 ||Desarrollar plan de pruebas automatizadas con Monkey test |Tester 1, Tester 2|1,2|06/11/23|17/11/23|4|
+
+## **3. Analisis de Desempeño**
+
+
+## **4. Revisión de Assecibilidad**
