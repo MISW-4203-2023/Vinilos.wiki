@@ -9,4 +9,4 @@
 
 ## Sprint 3:
 
-[Plan de pruebas vinilos - v3](Plan de pruebas vinilos -v3)
+[Plan de pruebas vinilos - v3](Plan_pruebas_vinilos-v3)
