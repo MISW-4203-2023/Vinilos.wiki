@@ -6,8 +6,9 @@
 
 
 ### Pruebas E2E
+Se realizaron las pruebas E2E automatizadas para las 8 HU descritas en cada Sprint, estas pruebas se realizaron con Expresso y se abarcaron difentes escenarios, como tambien que los 31 test desarrollados pasaron con exito.
 
-[Video funcionamiento](Funcionamiento)
+[Video funcionamiento](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_ninog12_uniandes_edu_co/EYgGaEpXqBZOsQT2IPkySDoBLSKoTANzHWtguRvqS0grQA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=TCFGzC)
 
 [Video pruebas e2e manuales]
 
