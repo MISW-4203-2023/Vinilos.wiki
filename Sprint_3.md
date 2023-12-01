@@ -7,7 +7,7 @@
 
 ### Pruebas E2E
 
-[Video funcionamiento]
+[Video funcionamiento](Funcionamiento)
 
 [Video pruebas e2e manuales]
 
