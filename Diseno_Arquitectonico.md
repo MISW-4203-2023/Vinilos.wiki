@@ -15,3 +15,8 @@
 [Diagrama de Clases Parte 1](https://uniandes.sharepoint.com/:i:/s/EquipoXXAplicacionesMviles/EVcWDPqJIoRGm_pfJiOBuTgBMKQoviMg7_h_vsLlN2IKLg?e=AlxIRS)
 
 [Diagrama de Clases Parte 2](https://uniandes.sharepoint.com/:i:/s/EquipoXXAplicacionesMviles/EZBYo5iE3NRLn2Y2bSJH9rEBSaNfYp_5laQYln35UNCemA?e=0NyV5E)
+
+
+## Sprint 3
+
+![Diagrama de Clases](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/dfb3284b-4238-4c2a-beac-9b5678bb8924)
