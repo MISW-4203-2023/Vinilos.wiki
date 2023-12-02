@@ -154,7 +154,7 @@ Para nuestra validación de desempeño de la aplicación se hizo uso de Profiler
 
 ## **4. Revisión de Accesibilidad**
 
-Implementamos TalkBack, una funcionalidad de lectura de pantalla para personas con discapacidad visual. Además, utilizamos una aplicación de pruebas de accesibilidad para evaluar exhaustivamente la interfaz de usuario. Esta combinación de herramientas nos permitió identificar y abordar posibles barreras de accesibilidad, asegurando que nuestra aplicación sea inclusiva y accesible para todos los usuarios, cumpliendo así con los estándares de usabilidad y facilitando una experiencia positiva para cada usuario, independientemente de sus capacidades.
+Implementamos TalkBack, una funcionalidad de lectura de pantalla para personas con discapacidad visual. Además, utilizamos una aplicación de pruebas de accesibilidad  (AccessibilityScanner) para evaluar exhaustivamente la interfaz de usuario. Esta combinación de herramientas nos permitió identificar y abordar posibles barreras de accesibilidad, asegurando que nuestra aplicación sea inclusiva y accesible para todos los usuarios, cumpliendo así con los estándares de usabilidad y facilitando una experiencia positiva para cada usuario, independientemente de sus capacidades.
 
 ## **5. Resultados de las pruebas**
 
