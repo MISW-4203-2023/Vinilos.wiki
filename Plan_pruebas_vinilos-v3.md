@@ -22,7 +22,7 @@
  
 **1.5. Diagrama de Arquitectura:**
 
-[Diagramas](Diagramas_V2) 
+[Diagramas](Diagramas) 
 
 
 **1.6. Diagrama de Contexto:**
