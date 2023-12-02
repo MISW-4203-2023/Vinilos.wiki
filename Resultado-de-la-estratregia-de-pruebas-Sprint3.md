@@ -98,6 +98,12 @@ Se ejecutaron pruebas de funcionalidad que validaron en este sprint lo siguiente
 ![Captura de pantalla 2023-12-01 151746](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/9c9d3fe2-38db-46a6-8acd-4fb0b063e5df)
 
 
+
+[Video funcionamiento](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_ninog12_uniandes_edu_co/EYgGaEpXqBZOsQT2IPkySDoBLSKoTANzHWtguRvqS0grQA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=TCFGzC)
+
+[Video pruebas e2e manuales](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_ninog12_uniandes_edu_co/EQ6xv28iJu1NoiXHs5UwUZMBMFRhJqIV51JTKrg6OFN0EQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=gXclc2)
+
+
 ## Accesibilidad
 
 En el marco de nuestras pruebas de accesibilidad, y en cumplimiento con el plan de pruebas establecido, hemos empleado dos aplicaciones para Android: TalkBack y las pruebas de accesibilidad. Este proceso ha implicado la minuciosa verificación de las 8 Historias de Usuario (HU) desarrolladas. Durante este análisis, identificamos diversas sugerencias que abordamos de manera exhaustiva, abordando cada una de ellas de forma individual. Nuestra meta ha sido proporcionar soluciones con el objetivo de optimizar la experiencia de navegación en la aplicación, garantizando así la accesibilidad y usabilidad para todos los usuarios.
