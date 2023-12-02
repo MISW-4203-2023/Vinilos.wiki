@@ -45,7 +45,7 @@
 
 * Evaluar el cumplimiento de los atributos de calidad de las [funcionalidades core](bookmark://_Funcionalidades_Core) sobre la interfaz de usuario mediante la implementación de pruebas manuales, pruebas automatizadas e2e y pruebas unitarias. 
 
-* Validar el correcto funcionamiento de la aplicación para listar artistas y listar álbumes. 
+* Validar el correcto funcionamiento de la aplicación para las funcionalidades core. 
 
 * Identificar y documentar errores sobre las [funcionalidades core](bookmark://_Funcionalidades_Core) del sistema. 
 
@@ -53,20 +53,26 @@
 
 * Establecer métricas específicas para evaluar el rendimiento, identificar posibles cuellos de botella y optimizar el sistema para ofrecer una experiencia de usuario óptima.
 
+* Asegurar un rendimiento eficiente de la aplicación bajo diversas cargas esenciales. Esto implica la realización de pruebas de carga para evaluar la capacidad de respuesta del sistema, identificar y resolver posibles cuellos de botella, y comparar los resultados con métricas de rendimiento predefinidas para garantizar el cumplimiento de los estándares.
+
+* Garantizar una experiencia inclusiva para todos los usuarios al realizar pruebas específicas de accesibilidad. Esto implica la evaluación conforme a pautas reconocidas, identificación y corrección de barreras de acceso, y la colaboración con usuarios con discapacidades para obtener retroalimentación directa y realizar ajustes necesarios.
+
 
 **2.2. Duración de la iteración de pruebas:**
 
-La duración del sprint será de dos semanas a partir del lunes 6 de noviembre al viernes 17 de noviembre, dedicando una intensidad de 32 horas por sprint.
+La duración del sprint será de dos semanas a partir del lunes 20 de noviembre al viernes 1 de diciembre, dedicando una intensidad de 32 horas por sprint.
 
 |#|Actividad|Responsable|Objetivos|Fecha Inicio|Fecha Entrega|Horas Personas|
 |--|--|--|--|--|--|--|
 |1|Realizar pruebas manuales sobre la interfaz.|Tester 1 |1,2|06/11/23|17/11/23|1|
-|2|Desarrollar las pruebas unitarias para el repository y el view Model |Tester 2, Tester 3, Tester 4|1,2|06/11/23|17/11/23|2,5,5|
-|3|Desarrollar las pruebas automatizadas E2E sobre la navegación de las pantallas.|-Tester 2|1,2|06/11/23|17/11/23|4|
-|4|Desarrollar las pruebas automatizadas E2E sobre la interfaz de las pantallas.|Tester 1 |1,2|06/11/23|17/11/23|4|
-|5|Desarrollar plan de pruebas automatizadas con Monkey test |Tester 1, Tester 2|1,2|06/11/23|17/11/23|2,2|
-|6|Documentar las incidencias encontradas en la aplicación |Tester 1, Tester 3|3|06/11/23|17/11/23|1,3|
-|7|Documentar las incidencias encontradas en la aplicación |Tester 4|4|06/11/23|17/11/23|3|
+|2|Desarrollar las pruebas unitarias para el repository y el view Model |Tester 2, Tester 3, Tester 4|1,2|20/11/23|1/12/23|2,5,5|
+|3|Desarrollar las pruebas automatizadas E2E sobre la navegación de las pantallas.|-Tester 2|1,2|20/11/23|1/12/23|4|
+|4|Desarrollar las pruebas automatizadas E2E sobre la interfaz de las pantallas.|Tester 1 |1,2|20/11/23|1/12/23|4|
+|5|Documentar y analisar el desempeño en memoria, cpu y red de la aplicación.|Tester 2, Tester 3, Tester 4 |1,2,6|20/11/23|1/12/23|4|
+|6|Documentar y Desarrollar las pruebas de accesibilidad de la aplicación|Tester 1 |1,2,7|20/11/23|1/12/23|4|
+|7|Desarrollar plan de pruebas automatizadas con Monkey test |Tester 1, Tester 2|1,2|20/11/23|1/12/23|2,2|
+|8|Documentar las incidencias encontradas en la aplicación |Tester 1, Tester 3|3|20/11/23|1/12/23|1,3|
+97|Documentar las incidencias encontradas en la aplicación |Tester 4|4|20/11/23|1/12/23|3|
 
 **2.3. Presupuesto de pruebas: **
 
@@ -89,6 +95,8 @@ El valor de un ingeniero tester automatizador es de $15.110 hora*
 3. Windows 10 y  11  
 4. Java 
 5. Docker  
+6. App pruebas accesibilidad
+7. Talkback
 
 * **Recursos de Hardware:**
 
@@ -112,6 +120,7 @@ El valor de un ingeniero tester automatizador es de $15.110 hora*
 |Sistema|Funcionales|Manuales|1,2|
 |Sistema|Funcionales|Pruebas Unitarias|1,2|
 |Sistema|Funcionales|Automatizadas E2E (Expresso y Monkey test) |1,2|
+|Sistema|Funcionales|Pruebas Accesibilidad (Talkback y App. Pruebas de accesibilidad) |1,2,6,7|
 
 **2.5. Distribución de Esfuerzo** 
 
@@ -121,11 +130,13 @@ Es importante recordar que este patrón sugiere que se debería dedicar más esf
 
 |#|Actividad|Responsable|Objetivos|Fecha Inicio|Fecha Entrega|Horas|
 |--|--|--|--|--|--|--|
-|Pruebas manuales|Realizar pruebas manuales sobre la interfaz.|Tester 1 |1,2|06/11/23|17/11/23|1|
-|Pruebas unitarias|Desarrollar las pruebas unitarias para el repository y el view Model |Tester 2, Tester 3, Tester 4|1,2|06/11/23|17/11/23|12|
-|Pruebas automatizadas E2E|Desarrollar las pruebas automatizadas E2E sobre la navegación de las pantallas.|-Tester 2|1,2|06/11/23|17/11/23|6|
-||Desarrollar las pruebas automatizadas E2E sobre la interfaz de las pantallas.|Tester 1 |1,2|06/11/23|17/11/23|6|
-||Desarrollar plan de pruebas automatizadas con Monkey test |Tester 1, Tester 2|1,2|06/11/23|17/11/23|4|
+|Pruebas manuales|Realizar pruebas manuales sobre la interfaz.|Tester 1 |1,2|20/11/23|1/12/23|1|
+|Pruebas unitarias|Desarrollar las pruebas unitarias para el repository y el view Model |Tester 2, Tester 3, Tester 4|1,2|20/11/23|1/12/23|12|
+|Pruebas automatizadas E2E|Desarrollar las pruebas automatizadas E2E sobre la navegación de las pantallas.|-Tester 2|1,2|20/11/23|1/12/23|6|
+||Desarrollar las pruebas automatizadas E2E sobre la interfaz de las pantallas.|Tester 1 |1,2|20/11/23|1/12/23|6|
+||Desarrollar plan de pruebas automatizadas con Monkey test |Tester 1, Tester 2|1,2|20/11/23|1/12/23|4|
+|Pruebas accesibilidad|Desarrollar las pruebas de accesibilidad (Talkback y App. Pruebas de accesibilidad)|-Tester 1|1,2,7|20/11/23|1/12/23|6|
+
 
 ## **3. Analisis de Desempeño**
 
