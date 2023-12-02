@@ -106,7 +106,7 @@ Se ejecutaron pruebas de funcionalidad que validaron en este sprint lo siguiente
 
 ## Accesibilidad
 
-En el marco de nuestras pruebas de accesibilidad, y en cumplimiento con el plan de pruebas establecido, hemos empleado dos aplicaciones para Android: TalkBack y las pruebas de accesibilidad. Este proceso ha implicado la minuciosa verificación de las 8 Historias de Usuario (HU) desarrolladas. Durante este análisis, identificamos diversas sugerencias que abordamos de manera exhaustiva, abordando cada una de ellas de forma individual. Nuestra meta ha sido proporcionar soluciones con el objetivo de optimizar la experiencia de navegación en la aplicación, garantizando así la accesibilidad y usabilidad para todos los usuarios.
+En el marco de nuestras pruebas de accesibilidad, y en cumplimiento con el plan de pruebas establecido, hemos empleado dos aplicaciones para Android: TalkBack y las pruebas de accesibilidad (AccessibilityScanner). Este proceso ha implicado la minuciosa verificación de las 8 Historias de Usuario (HU) desarrolladas. Durante este análisis, identificamos diversas sugerencias que abordamos de manera exhaustiva, abordando cada una de ellas de forma individual. Nuestra meta ha sido proporcionar soluciones con el objetivo de optimizar la experiencia de navegación en la aplicación, garantizando así la accesibilidad y usabilidad para todos los usuarios.
 
 Para encontrar el detalle de cada prueba se puede evidenciar un video y las Issues creadas para atacar cada sugerencia:
 
