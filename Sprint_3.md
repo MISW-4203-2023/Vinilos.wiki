@@ -10,7 +10,7 @@ Se realizaron las pruebas E2E automatizadas para las 8 HU descritas en cada Spri
 
 [Video funcionamiento](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_ninog12_uniandes_edu_co/EYgGaEpXqBZOsQT2IPkySDoBLSKoTANzHWtguRvqS0grQA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=TCFGzC)
 
-[Video pruebas e2e manuales]
+[Video pruebas e2e manuales](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_ninog12_uniandes_edu_co/EQ6xv28iJu1NoiXHs5UwUZMBMFRhJqIV51JTKrg6OFN0EQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=gXclc2)
 
 ### Resultados de la estrategia de pruebas
 
