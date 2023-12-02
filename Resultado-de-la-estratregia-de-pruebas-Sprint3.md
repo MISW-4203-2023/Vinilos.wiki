@@ -2,11 +2,11 @@
  
 ## Pruebas Unitarias 
 
-Se realizó el desarrollo y ejecución de pruebas unitarias para comprobar el funcionamiento de los componentes Viewmodel y Repository que se necesitaron para realizar la HU005. 
+Se realizó el desarrollo y ejecución de pruebas unitarias para comprobar el funcionamiento de los componentes Viewmodel y Repository para las historias de usuario. 
 
 ### Pruebas sobre CollectorsRepository 
 
-Para la realización de estas dos pruebas fue necesario primero modificar un objeto que contenga la lista del objeto Collection esta va a emular los datos que vienen del API Rest, esto se configuró en el archivo FakeDataSource 
+Para la realización de estas pruebas fue necesario primero modificar un objeto que contenga la lista del objeto Collection esta va a emular los datos que vienen del API Rest, esto se configuró en el archivo FakeDataSource 
 
 ![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/98bb89dc-a891-49b4-a5e8-7b3960cbce62)
 
@@ -14,19 +14,30 @@ Después se creó un FakeApiService para Coleccionistas, este va a emular el com
 
 ![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/ff559685-735a-43aa-ac35-04c50422c66f)
 
- Al igual que el ApiService es necesario emular el repository 
+![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/7c380412-c3ad-42a7-9c06-86d180cb7d8f)
 
-![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/4586a849-004d-4030-bff5-545f91f86e33)
+
+Al igual que el ApiService es necesario emular el repository 
+
+![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/2f564ba9-53e9-4007-8ef8-22ec30c5a272)
+
 
 Por último se crean las clases que van a contener los test y que probarán el funcionamiento de del  repository, dentro de cada prueba se realiza un assertEquals para comparar lo que traen las listas de FakeDataSource versus lo que trae el repository emulado. 
 
-![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/11c95362-3ca0-47a0-894e-876199e1e1b5)
+![Captura de pantalla 2023-12-01 193004](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/f7a51dd3-2771-458a-9b00-922c1b4b4797)
+
+![Captura de pantalla 2023-12-01 193217](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/d3460c70-ad42-41f3-869f-75add51b6d37)
+
+![Captura de pantalla 2023-12-01 193224](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/ed206459-f69c-4fce-a242-20163f970238)
+
 
 ### Ejecución de las pruebas: 
-![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/b95bafe8-6a3b-4744-847a-6e8db3158649)
+
+![Captura de pantalla 2023-12-01 193429](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/d010aede-6fbb-4bae-b012-72722198ae7a)
+
 
 ### Pruebas sobre los viewmodels 
-Para este caso se realizaron las pruebas unitarias sobre los viewModel de Collectors, con el fin de comprobar que cada viewModel cumpla con la función de conectarse con el AppContainer además de guardar las listas en el UiState correspondiente. 
+Para este caso se realizaron las pruebas unitarias sobre los viewModel , con el fin de comprobar que cada viewModel cumpla con la función de conectarse con el AppContainer además de guardar las listas en el UiState correspondiente. 
 Para estas pruebas se reutilizaron el FakeApiService para Collectors así como el FakeNetworkRepository. 
 Por otro lado, se tuvo que emular el distpacher del main creando uno propio en donde van a contener las rules de starting y finished 
 ![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/1c064d0d-b7ff-4d86-8a4b-2386459ace96)
@@ -66,3 +77,8 @@ Se ejecutaron pruebas de funcionalidad que validaron en este sprint lo siguiente
 3.	Que permita visualizar los coleccionistas en su respectiva pantalla, así como que aparecen en el orden expuesto por el Repositorio Fake
 
 ![image](https://github.com/MISW-4203-2023/Vinilos/assets/123474214/3d09593e-9fe2-439a-a1e1-171e92aaa8ca)
+
+
+## Accesibilidad
+
+## Analisis de desempeño
